@@ -1,26 +1,27 @@
-@import "variables";
+@use "sass:color";
+@use "variables" with ($accent: $accent);
 
-@import "font";
-@import "buttons";
-@import "form";
+@use "font";
+@use "buttons";
+@use "form";
 
-@import "header";
-@import "menu";
-@import "logo";
-@import "main";
-@import "post";
-@import "pagination";
-@import "footer";
+@use "header";
+@use "menu";
+@use "logo";
+@use "main";
+@use "post";
+@use "pagination";
+@use "footer";
 
-@import "section";
-@import "flexgrid";
+@use "section";
+@use "flexgrid";
 
 // unused since this is not a blog
-// @import "prism";
-// @import "syntax";
-// @import "code";
-// @import "terms";
-// @import "gist";
+// @use "prism";
+// @use "syntax";
+// @use "code";
+// @use "terms";
+// @use "gist";
 
 // allow the site to be wider
 .container {
@@ -38,7 +39,7 @@
     margin-bottom: -5px;
 
     // hide logos on small screens
-    @media ($phone) {
+    @media (variables.$phone) {
         display: none;
     }
 }
@@ -72,7 +73,7 @@
 
 // image caption
 .caption {
-    color: mix($accent, #afafaf, 2%);
+    color: color.mix($accent, #afafaf, 2%);
 }
 
 // Allow links to be word broken

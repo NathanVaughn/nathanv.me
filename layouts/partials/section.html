@@ -1,7 +1,7 @@
 {{/* Adapted from https://github.com/justinnuwin/hugo-theme-terminal/blob/abeedc40fcbe7e97f1cfe0ddd6369df9e54f52ae/layouts/partials/section.html */}}
 
-{{ if in "2col-left 2col-right" .Params.Layout }}
-  <div class="section-2col section-{{ .Params.Layout | plainify }}">
+{{ if and .Layout (in "2col-left 2col-right" .Layout) }}
+  <div class="section-2col section-{{ .Layout | plainify }}">
     <div class="section-2col-img-container">
       {{ .Scratch.Set "cover_type" "section" }}
       {{ partial "cover.html" . }}

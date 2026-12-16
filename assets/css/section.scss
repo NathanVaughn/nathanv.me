@@ -1,5 +1,7 @@
 // adapted from https://github.com/justinnuwin/hugo-theme-terminal/blob/abeedc40fcbe7e97f1cfe0ddd6369df9e54f52ae/assets/css/section.css
 
+@use "variables" as *;
+
 .sections {
     width: 100%;
 }
