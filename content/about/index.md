@@ -17,6 +17,6 @@ professionally and on my own, from building my own
 to working on
 [3D vision technology for air-to-air refueling]({{< relref "/work-experience/collins-aerospace" >}}).
 Outside of work, I volunteer with FIRST robotics and the American Solar Challenge.
-I'm a big fan of aviation, building computers, and Python programming.
+I love aviation, building computers, and Python programming.
 
 [One Page Resume](https://links.nathanv.me/resume)
