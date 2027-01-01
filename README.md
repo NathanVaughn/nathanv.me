@@ -4,6 +4,12 @@ My portfolio website.
 
 This is highly inspired by [justinnuwin.github.io](https://github.com/justinnuwin/justinnuwin.github.io).
 
+## Setup
+
+```bash
+git config push.recurseSubmodules on-demand
+```
+
 ## Installation
 
 ```bash
